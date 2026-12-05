@@ -34,7 +34,7 @@ footer{background:#061f40;color:#dbeafe;padding:28px 5%;text-align:center;line-h
 <body>
 <header>
  <div class="brand"><div class="logo">AE</div><div><h1>ADHIRAJ ENTERPRISES</h1><p>SOLAR PRODUCTS</p></div></div>
- <nav><button class="outline" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Our Products</button><button class="primary" onclick="openLogin()">Admin Login</button></nav>
+ <nav><button class="outline" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Our Products</button><button class="primary" onclick="document.getElementById('loginModal').classList.add('show')">Admin Login</button></nav>
 </header>
 <section class="hero">
  <div><div class="tag">SMART • CLEAN • SOLAR</div><h2>Power your spaces with the sun.</h2><p>Explore solar lighting and other solar products from Adhiraj Enterprises. Browse products, check prices and place your order directly with us on WhatsApp.</p><a class="btn primary" href="#products">Explore Products ↓</a></div>
@@ -85,9 +85,6 @@ function render(){
  grid.innerHTML=list.map(p=>{
   const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
   return `<article class="card"><div class="photo">${image}</div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description)}</div><div class="price">${money(p.price)}</div><div class="hint">${esc(p.availability||'Availability on request')}</div><div class="cardactions"><button class="green" data-order-id="${esc(p.id)}">Order on WhatsApp</button></div></div></article>`;
- }).join('');
-  const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
-  return '<article class="card"><div class="photo">'+image+'</div><div class="cardbody"><h3>'+esc(p.name)+'</h3><div class="desc">'+esc(p.description)+'</div><div class="price">'+money(p.price)+'</div><div class="hint">'+esc(p.availability||'Availability on request')+'</div><div class="cardactions"><button class="green" onclick="order(\\''+esc(p.id)+'\\')">Order on WhatsApp</button></div></div></article>';
  }).join('');
 }
 document.getElementById('productGrid').addEventListener('click',function(e){
