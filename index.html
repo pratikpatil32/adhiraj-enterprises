@@ -84,6 +84,13 @@ function render(){
  if(!list.length){grid.innerHTML='<div class="empty">No products available right now. Please contact us on WhatsApp.</div>';return;}
  grid.innerHTML=list.map(p=>{
   const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
+  return `<article class="card"><div class="photo">${image}</div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description)}</div><div class="price">${money(p.price)}</div><div class="hint">${esc(p.availability||'Availability on request')}</div><div class="cardactions"><button class="green" data-order-id="${esc(p.id)}">Order on WhatsApp</button></div></div></article>`;
+ }).join('');
+ document.getElementById('productGrid').addEventListener('click',function(e){
+  const button=e.target.closest('[data-order-id]');
+  if(button)order(button.dataset.orderId);
+ },{once:true});
+  const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
   return '<article class="card"><div class="photo">'+image+'</div><div class="cardbody"><h3>'+esc(p.name)+'</h3><div class="desc">'+esc(p.description)+'</div><div class="price">'+money(p.price)+'</div><div class="hint">'+esc(p.availability||'Availability on request')+'</div><div class="cardactions"><button class="green" onclick="order(\\''+esc(p.id)+'\\')">Order on WhatsApp</button></div></div></article>';
  }).join('');
 }
@@ -112,7 +119,8 @@ function order(id){
 }
 function renderManage(){
  const el=document.getElementById('manageList');
- el.innerHTML=products.length?products.map(p=>'<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #e5eaf1;padding:10px;border-radius:10px"><span><b>'+esc(p.name)+'</b><br><small>'+money(p.price)+'</small></span><button onclick="removeProduct(\\''+esc(p.id)+'\\')">Delete</button></div>').join(''):'<p class="hint">No products added yet.</p>';
+ el.innerHTML=products.length?products.map(p=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #e5eaf1;padding:10px;border-radius:10px"><span><b>${esc(p.name)}</b><br><small>${money(p.price)}</small></span><button data-delete-id="${esc(p.id)}">Delete</button></div>`).join(''):'<p class="hint">No products added yet.</p>';
+ el.onclick=async function(e){const button=e.target.closest('[data-delete-id]');if(button)await removeProduct(button.dataset.deleteId);};
 }
 async function removeProduct(id){
  if(!currentAdmin||!confirm('Delete this product?'))return;
