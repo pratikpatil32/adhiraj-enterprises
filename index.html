@@ -86,14 +86,14 @@ function render(){
   const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
   return `<article class="card"><div class="photo">${image}</div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description)}</div><div class="price">${money(p.price)}</div><div class="hint">${esc(p.availability||'Availability on request')}</div><div class="cardactions"><button class="green" data-order-id="${esc(p.id)}">Order on WhatsApp</button></div></div></article>`;
  }).join('');
- document.getElementById('productGrid').addEventListener('click',function(e){
-  const button=e.target.closest('[data-order-id]');
-  if(button)order(button.dataset.orderId);
- },{once:true});
   const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
   return '<article class="card"><div class="photo">'+image+'</div><div class="cardbody"><h3>'+esc(p.name)+'</h3><div class="desc">'+esc(p.description)+'</div><div class="price">'+money(p.price)+'</div><div class="hint">'+esc(p.availability||'Availability on request')+'</div><div class="cardactions"><button class="green" onclick="order(\\''+esc(p.id)+'\\')">Order on WhatsApp</button></div></div></article>';
  }).join('');
 }
+document.getElementById('productGrid').addEventListener('click',function(e){
+ const button=e.target.closest('[data-order-id]');
+ if(button)order(button.dataset.orderId);
+});
 async function loadProducts(){
  const grid=document.getElementById('productGrid');grid.innerHTML='<div class="empty">Loading products…</div>';
  const result=await supabaseClient.from('products').select('id,name,description,price,availability,image_url,created_at').eq('is_active',true).order('created_at',{ascending:false});
