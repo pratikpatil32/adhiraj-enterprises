@@ -20,7 +20,7 @@ button:disabled{opacity:.6;cursor:wait}.primary{background:var(--yellow);color:#
 .tools{display:flex;gap:10px;margin:22px 0;flex-wrap:wrap}.tools input{flex:1;min-width:190px}
 input,textarea{width:100%;padding:12px;border:1px solid #d5deea;border-radius:10px;font:inherit;background:white}textarea{min-height:90px;resize:vertical}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 22px #1c35500d;border:1px solid #e8edf4}
-.photo{height:205px;background:#e7eef6;display:grid;place-items:center;overflow:hidden;color:#6b7c93;font-size:50px}.photo img{width:100%;height:100%;object-fit:cover}
+.photo{height:260px;background:#fff;display:grid;place-items:center;overflow:hidden;color:#6b7c93;font-size:50px;padding:8px}.photo img{width:100%;height:100%;object-fit:contain;display:block}
 .cardbody{padding:16px}.card h3{margin:0 0 7px;font-size:18px}.desc{color:var(--muted);font-size:14px;line-height:1.5;min-height:42px}.price{font-size:22px;font-weight:800;color:var(--blue);margin:12px 0}.cardactions{display:flex;gap:8px}.cardactions button{flex:1}
 .empty{grid-column:1/-1;text-align:center;padding:42px;background:white;border-radius:16px;color:var(--muted)}
 footer{background:#061f40;color:#dbeafe;padding:28px 5%;text-align:center;line-height:1.8}.footerstrong{color:var(--yellow);font-weight:800}
@@ -28,7 +28,7 @@ footer{background:#061f40;color:#dbeafe;padding:28px 5%;text-align:center;line-h
 .panel h2{margin-top:0}.formgrid{display:grid;gap:12px}.hint{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:10px}.row>*{flex:1}.close{float:right;background:#eef2f7;color:#1f2937}
 .notice{margin:18px 0;padding:13px 15px;border-radius:12px;background:#fff7d6;color:#684e00;font-size:13px;line-height:1.5}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{min-height:150px}.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:540px){header{padding:14px 4%}.brand h1{font-size:16px}.hero{padding:38px 5%}.grid{grid-template-columns:1fr}.photo{height:220px}.wrap{padding:28px 4%}nav{width:100%}nav button{flex:1}.row{display:grid}}
+@media(max-width:540px){header{padding:14px 4%}.brand h1{font-size:16px}.hero{padding:38px 5%}.grid{grid-template-columns:1fr}.photo{height:300px}.wrap{padding:28px 4%}nav{width:100%}nav button{flex:1}.row{display:grid}}
 </style>
 </head>
 <body>
@@ -111,7 +111,7 @@ document.getElementById('loginForm').addEventListener('submit',async function(e)
 });
 function order(id){
  const p=products.find(x=>x.id===id);if(!p)return;
- const msg='Hello Adhiraj Enterprises, I want to order:\\nProduct: '+p.name+'\\nPrice: '+money(p.price)+'\\nPlease share availability and delivery details.';
+ const msg='Hello Adhiraj Enterprises, I want to order:\nProduct: '+p.name+'\nPrice: '+money(p.price)+'\nPlease share availability and delivery details.';
  window.open('https://wa.me/919637233776?text='+encodeURIComponent(msg),'_blank');
 }
 function renderManage(){
