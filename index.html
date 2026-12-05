@@ -4,29 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#073b78">
-<title>Adhiraj Enterprises | Solar Products</title>
+<title>ADHIRAJ ENTERPRISES | Solar Products</title>
 <style>
-:root{--blue:#073b78;--blue2:#0b57a4;--yellow:#ffd429;--ink:#172033;--muted:#64748b;--bg:#f4f7fb;--white:#fff}
+:root{--blue:#073b78;--blue2:#0b57a4;--yellow:#ffd429;--ink:#172033;--muted:#64748b;--bg:#f4f7fb}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
 header{background:var(--blue);color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:50%;background:var(--yellow);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:19px}
 .brand h1{font-size:20px;margin:0}.brand p{margin:4px 0 0;color:#dbeafe;font-size:12px;letter-spacing:1.4px}
 nav{display:flex;gap:10px;align-items:center}button,.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
-.primary{background:var(--yellow);color:#10233d}.outline{background:transparent;color:white;border:1px solid #ffffff88}.dark{background:var(--blue);color:white}.green{background:#16834b;color:white}
+button:disabled{opacity:.6;cursor:wait}.primary{background:var(--yellow);color:#10233d}.outline{background:transparent;color:white;border:1px solid #ffffff88}.dark{background:var(--blue);color:white}.green{background:#16834b;color:white}
 .hero{background:linear-gradient(115deg,#073b78,#0b57a4);color:white;padding:54px 5%;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
-.hero h2{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:0 0 15px}.hero p{color:#dbeafe;line-height:1.7;max-width:600px}.hero .tag{color:var(--yellow);font-weight:800;letter-spacing:2px;font-size:12px}
+.hero h2{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:0 0 15px}.hero p{color:#dbeafe;line-height:1.7;max-width:600px}.tag{color:var(--yellow);font-weight:800;letter-spacing:2px;font-size:12px}
 .hero-art{min-height:220px;border-radius:22px;background:linear-gradient(145deg,#e5f3ff,#a9d4f5);display:grid;place-items:center;color:var(--blue);font-size:72px}
-.wrap{max-width:1180px;margin:auto;padding:34px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap}.section-head h2{margin:0;font-size:28px}.section-head p{margin:7px 0 0;color:var(--muted)}
+.wrap{max-width:1180px;margin:auto;padding:34px 5%}.section-head h2{margin:0;font-size:28px}.section-head p{margin:7px 0 0;color:var(--muted)}
 .tools{display:flex;gap:10px;margin:22px 0;flex-wrap:wrap}.tools input{flex:1;min-width:190px}
 input,textarea{width:100%;padding:12px;border:1px solid #d5deea;border-radius:10px;font:inherit;background:white}textarea{min-height:90px;resize:vertical}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 22px #1c35500d;border:1px solid #e8edf4}
-.photo{height:205px;background:#e7eef6;display:grid;place-items:center;overflow:hidden;color:#6b7c93;font-size:50px}.photo img{width:100%;height:100%;object-fit:cover}.cardbody{padding:16px}.card h3{margin:0 0 7px;font-size:18px}.desc{color:var(--muted);font-size:14px;line-height:1.5;min-height:42px}.price{font-size:22px;font-weight:800;color:var(--blue);margin:12px 0}.cardactions{display:flex;gap:8px}.cardactions button{flex:1}
+.photo{height:205px;background:#e7eef6;display:grid;place-items:center;overflow:hidden;color:#6b7c93;font-size:50px}.photo img{width:100%;height:100%;object-fit:cover}
+.cardbody{padding:16px}.card h3{margin:0 0 7px;font-size:18px}.desc{color:var(--muted);font-size:14px;line-height:1.5;min-height:42px}.price{font-size:22px;font-weight:800;color:var(--blue);margin:12px 0}.cardactions{display:flex;gap:8px}.cardactions button{flex:1}
 .empty{grid-column:1/-1;text-align:center;padding:42px;background:white;border-radius:16px;color:var(--muted)}
 footer{background:#061f40;color:#dbeafe;padding:28px 5%;text-align:center;line-height:1.8}.footerstrong{color:var(--yellow);font-weight:800}
-.modal{display:none;position:fixed;inset:0;background:#06152dcc;z-index:5;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.panel{background:white;width:min(560px,100%);max-height:90vh;overflow:auto;border-radius:18px;padding:22px}.panel h2{margin-top:0}.formgrid{display:grid;gap:12px}.hint{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:10px}.row>*{flex:1}.close{float:right;background:#eef2f7;color:#1f2937}
+.modal{display:none;position:fixed;inset:0;background:#06152dcc;z-index:5;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.panel{background:white;width:min(560px,100%);max-height:90vh;overflow:auto;border-radius:18px;padding:22px}
+.panel h2{margin-top:0}.formgrid{display:grid;gap:12px}.hint{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:10px}.row>*{flex:1}.close{float:right;background:#eef2f7;color:#1f2937}
 .notice{margin:18px 0;padding:13px 15px;border-radius:12px;background:#fff7d6;color:#684e00;font-size:13px;line-height:1.5}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{min-height:150px}.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:540px){header{padding:14px 4%}.brand h1{font-size:16px}.hero{padding:38px 5%}.grid{grid-template-columns:1fr}.photo{height:220px}.wrap{padding:28px 4%}nav{width:100%}nav button{flex:1}}
+@media(max-width:540px){header{padding:14px 4%}.brand h1{font-size:16px}.hero{padding:38px 5%}.grid{grid-template-columns:1fr}.photo{height:220px}.wrap{padding:28px 4%}nav{width:100%}nav button{flex:1}.row{display:grid}}
 </style>
 </head>
 <body>
@@ -39,74 +41,120 @@ footer{background:#061f40;color:#dbeafe;padding:28px 5%;text-align:center;line-h
  <div class="hero-art">☀️</div>
 </section>
 <main class="wrap" id="products">
- <div class="section-head"><div><h2>Our Solar Products</h2><p>Find the right solar solution for your home, garden and business.</p></div></div>
+ <div class="section-head"><h2>Our Solar Products</h2><p>Find the right solar solution for your home, garden and business.</p></div>
  <div class="tools"><input id="search" placeholder="Search products..." oninput="render()"></div>
- <div class="grid" id="productGrid"></div>
- <div class="notice"><b>Important:</b> This is a working front-end demo, not yet a live public store. Products and the demo password are saved only in this browser. WhatsApp opens a pre-filled order message; automatic email alerts, shared product storage, secure login and a public website link need a connected backend and hosting.</div>
+ <div class="grid" id="productGrid"><div class="empty">Loading products…</div></div>
+ <div class="notice"><b>Need help choosing a solar product?</b> Browse our available products and contact ADHIRAJ ENTERPRISES directly on WhatsApp for availability, delivery and installation details.</div>
 </main>
 <footer><div class="footerstrong">ADHIRAJ ENTERPRISES – SOLAR PRODUCTS</div>Rashivade, Dist. Kolhapur, Maharashtra<br>Call / WhatsApp: <a style="color:#fff" href="https://wa.me/919637233776">+91 96372 33776</a><br>© <span id="year"></span> Adhiraj Enterprises. All rights reserved.</footer>
-
-<div class="modal" id="loginModal"><div class="panel"><button class="close" onclick="closeLogin()">Close ✕</button><h2>Admin Login</h2><p class="hint">Demo only: this login is stored in this browser and is not secure for a public website.</p><form class="formgrid" id="loginForm"><input id="loginPhone" type="tel" value="9637233776" placeholder="Mobile number" required><input id="loginPassword" type="password" placeholder="Password" required><button class="dark" type="submit">Login</button></form><p class="hint" id="loginHint">First time? Use the setup option below to create a local demo password.</p><button class="outline" style="color:#073b78;border-color:#cbd5e1" onclick="setupPassword()">Set / Reset demo password</button></div></div>
-<div class="modal" id="adminModal"><div class="panel"><button class="close" onclick="closeAdmin()">Logout ✕</button><h2>Admin Dashboard</h2><p class="hint">Add a product photo, price and details. Demo products are saved only on this device/browser.</p>
+<div class="modal" id="loginModal"><div class="panel"><button class="close" onclick="closeLogin()">Close ✕</button><h2>Admin Login</h2><p class="hint">Sign in with the administrator email and password created in Supabase.</p><form class="formgrid" id="loginForm"><input id="loginEmail" type="email" placeholder="Admin email address" autocomplete="username" required><input id="loginPassword" type="password" placeholder="Password" autocomplete="current-password" required><button class="dark" type="submit">Login</button></form><p class="hint">Only the registered administrator can manage products.</p></div></div>
+<div class="modal" id="adminModal"><div class="panel"><button class="close" onclick="logoutAdmin()">Logout ✕</button><h2>Admin Dashboard</h2><p class="hint">Products published here are stored online and shown to all website visitors.</p>
 <form class="formgrid" id="productForm">
  <input id="pname" placeholder="Product name" required>
- <div class="row"><input id="pprice" type="number" min="1" placeholder="Price (₹)" required><input id="pstock" placeholder="Availability (e.g. In stock)"></div>
+ <div class="row"><input id="pprice" type="number" min="0" step="0.01" placeholder="Price (₹)" required><input id="pstock" placeholder="Availability (e.g. In stock)"></div>
  <textarea id="pdesc" placeholder="Product information / features" required></textarea>
- <label><b>Product photo</b><input id="pimage" type="file" accept="image/*" required></label>
+ <label><b>Product photo (JPG, PNG or WebP; max 5 MB)</b><input id="pimage" type="file" accept="image/jpeg,image/png,image/webp" required></label>
  <button class="dark" type="submit">Save Product</button>
 </form>
-<hr style="border:0;border-top:1px solid #e5eaf1;margin:20px 0">
-<h3>Manage products</h3><div id="manageList" class="formgrid"></div>
+<hr style="border:0;border-top:1px solid #e5eaf1;margin:20px 0"><h3>Manage products</h3><div id="manageList" class="formgrid"></div>
 </div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const KEY='adhiraj_solar_products_v1';
-let products=JSON.parse(localStorage.getItem(KEY)||'[]');
-function save(){localStorage.setItem(KEY,JSON.stringify(products));render();renderManage()}
-function money(n){return '₹'+Number(n).toLocaleString('en-IN')}
+const SUPABASE_URL = 'https://gnpxekyhzaaufvuzlqhg.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_KmiozrKEVHXygf1N9QPMpA_Qs6XZ3Kx';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+let products = [];
+let currentAdmin = null;
+function money(n){return '₹' + Number(n).toLocaleString('en-IN');}
+function esc(s){return String(s || '').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function openLogin(){if(currentAdmin){openAdminDashboard();return;}document.getElementById('loginModal').classList.add('show');}
+function closeLogin(){document.getElementById('loginModal').classList.remove('show');}
+function openAdminDashboard(){document.getElementById('loginModal').classList.remove('show');document.getElementById('adminModal').classList.add('show');renderManage();}
+async function logoutAdmin(){await supabaseClient.auth.signOut();currentAdmin=null;document.getElementById('adminModal').classList.remove('show');}
+async function verifyAdmin(user){
+ const result=await supabaseClient.from('admin_users').select('user_id').eq('user_id',user.id).maybeSingle();
+ if(result.error)throw result.error;
+ if(!result.data)throw new Error('This account is not registered as a website administrator.');
+ currentAdmin=user;
+}
 function render(){
  const q=(document.getElementById('search').value||'').toLowerCase();
- const list=products.filter(p=>(p.name+' '+p.desc).toLowerCase().includes(q));
+ const list=products.filter(p=>(p.name+' '+(p.description||'')).toLowerCase().includes(q));
  const grid=document.getElementById('productGrid');
- if(!list.length){grid.innerHTML='<div class="empty">No products added yet. Use “Add Product” to upload your first solar product.</div>';return}
- grid.innerHTML=list.map(p=>`<article class="card"><div class="photo">${p.image?`<img src="${p.image}" alt="${esc(p.name)}">`:'☀️'}</div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.desc)}</div><div class="price">${money(p.price)}</div><div class="hint">${esc(p.stock||'Availability on request')}</div><div class="cardactions"><button class="green" onclick="order('${p.id}')">Order on WhatsApp</button></div></div></article>`).join('');
+ if(!list.length){grid.innerHTML='<div class="empty">No products available right now. Please contact us on WhatsApp.</div>';return;}
+ grid.innerHTML=list.map(p=>{
+  const image=p.image_url?'<img src="'+esc(p.image_url)+'" alt="'+esc(p.name)+'">':'☀️';
+  return '<article class="card"><div class="photo">'+image+'</div><div class="cardbody"><h3>'+esc(p.name)+'</h3><div class="desc">'+esc(p.description)+'</div><div class="price">'+money(p.price)+'</div><div class="hint">'+esc(p.availability||'Availability on request')+'</div><div class="cardactions"><button class="green" onclick="order(\\''+esc(p.id)+'\\')">Order on WhatsApp</button></div></div></article>';
+ }).join('');
 }
-function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-const ADMIN_PHONE='9637233776';
-function openLogin(){document.getElementById('loginModal').classList.add('show')}
-function closeLogin(){document.getElementById('loginModal').classList.remove('show')}
-function setupPassword(){
- const pw=prompt('Create a demo password (saved only in this browser):');
- if(pw && pw.length>=6){localStorage.setItem('adhiraj_demo_pw',pw);alert('Demo password saved in this browser.');}
- else if(pw!==null){alert('Use at least 6 characters.');}
+async function loadProducts(){
+ const grid=document.getElementById('productGrid');grid.innerHTML='<div class="empty">Loading products…</div>';
+ const result=await supabaseClient.from('products').select('id,name,description,price,availability,image_url,created_at').eq('is_active',true).order('created_at',{ascending:false});
+ if(result.error){console.error(result.error);grid.innerHTML='<div class="empty">Products could not be loaded. Please contact us on WhatsApp.</div>';return;}
+ products=result.data||[];render();
 }
-document.getElementById('loginForm').addEventListener('submit',e=>{
- e.preventDefault();
- const phone=document.getElementById('loginPhone').value.replace(/\\D/g,'');
- const pw=document.getElementById('loginPassword').value;
- if(phone===ADMIN_PHONE && localStorage.getItem('adhiraj_demo_pw')===pw){
- closeLogin();document.getElementById('adminModal').classList.add('show');renderManage();
- } else {alert('Incorrect mobile number or password. Set a demo password first if this is your first login.');}
+document.getElementById('loginForm').addEventListener('submit',async function(e){
+ e.preventDefault();const button=e.target.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Signing in…';
+ try{
+  const email=document.getElementById('loginEmail').value.trim();
+  const password=document.getElementById('loginPassword').value;
+  const result=await supabaseClient.auth.signInWithPassword({email:email,password:password});
+  if(result.error)throw result.error;
+  try{await verifyAdmin(result.data.user);}catch(adminError){await supabaseClient.auth.signOut();throw adminError;}
+  closeLogin();openAdminDashboard();
+ }catch(error){alert(error.message||'Login failed. Please check your email and password.');}
+ finally{button.disabled=false;button.textContent='Login';}
 });
-function openAdmin(){openLogin()}
-function closeAdmin(){document.getElementById('adminModal').classList.remove('show')}
 function order(id){
  const p=products.find(x=>x.id===id);if(!p)return;
- const msg=`Hello Adhiraj Enterprises, I want to order:\nProduct: ${p.name}\nPrice: ${money(p.price)}\nPlease share availability and delivery details.`;
+ const msg='Hello Adhiraj Enterprises, I want to order:\\nProduct: '+p.name+'\\nPrice: '+money(p.price)+'\\nPlease share availability and delivery details.';
  window.open('https://wa.me/919637233776?text='+encodeURIComponent(msg),'_blank');
 }
 function renderManage(){
  const el=document.getElementById('manageList');
- el.innerHTML=products.length?products.map(p=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #e5eaf1;padding:10px;border-radius:10px"><span><b>${esc(p.name)}</b><br><small>${money(p.price)}</small></span><button onclick="removeProduct('${p.id}')">Delete</button></div>`).join(''):'<p class="hint">No products added yet.</p>';
+ el.innerHTML=products.length?products.map(p=>'<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #e5eaf1;padding:10px;border-radius:10px"><span><b>'+esc(p.name)+'</b><br><small>'+money(p.price)+'</small></span><button onclick="removeProduct(\\''+esc(p.id)+'\\')">Delete</button></div>').join(''):'<p class="hint">No products added yet.</p>';
 }
-function removeProduct(id){if(confirm('Delete this product?')){products=products.filter(p=>p.id!==id);save()}}
-document.getElementById('productForm').addEventListener('submit',e=>{
- e.preventDefault();const file=document.getElementById('pimage').files[0];if(!file)return;
- const reader=new FileReader();reader.onload=()=>{
- products.unshift({id:Date.now().toString(),name:document.getElementById('pname').value.trim(),price:document.getElementById('pprice').value,stock:document.getElementById('pstock').value,desc:document.getElementById('pdesc').value.trim(),image:reader.result});
- save();e.target.reset();alert('Product saved in this browser.');};
- reader.readAsDataURL(file);
+async function removeProduct(id){
+ if(!currentAdmin||!confirm('Delete this product?'))return;
+ const result=await supabaseClient.from('products').delete().eq('id',id);
+ if(result.error){alert('Could not delete product: '+result.error.message);return;}
+ await loadProducts();renderManage();
+}
+document.getElementById('productForm').addEventListener('submit',async function(e){
+ e.preventDefault();if(!currentAdmin){alert('Please log in again.');return;}
+ const file=document.getElementById('pimage').files[0];if(!file){alert('Please select a product photo.');return;}
+ if(!['image/jpeg','image/png','image/webp'].includes(file.type)){alert('Please use a JPG, PNG or WebP image.');return;}
+ if(file.size>5*1024*1024){alert('Image must be 5 MB or smaller.');return;}
+ const button=e.target.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Uploading…';
+ const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,'-');
+ const imagePath=currentAdmin.id+'/'+Date.now()+'-'+safeName;
+ try{
+  const upload=await supabaseClient.storage.from('product-images').upload(imagePath,file,{cacheControl:'3600',upsert:false,contentType:file.type});
+  if(upload.error)throw upload.error;
+  const publicImage=supabaseClient.storage.from('product-images').getPublicUrl(imagePath);
+  const insert=await supabaseClient.from('products').insert({
+   name:document.getElementById('pname').value.trim(),
+   price:Number(document.getElementById('pprice').value),
+   availability:document.getElementById('pstock').value.trim()||'Available',
+   description:document.getElementById('pdesc').value.trim(),
+   image_url:publicImage.data.publicUrl,created_by:currentAdmin.id
+  });
+  if(insert.error){await supabaseClient.storage.from('product-images').remove([imagePath]);throw insert.error;}
+  e.target.reset();await loadProducts();renderManage();alert('Product published. It is now visible to customers on the website.');
+ }catch(error){console.error(error);alert('Could not save the product: '+(error.message||'Please try again.'));}
+ finally{button.disabled=false;button.textContent='Save Product';}
 });
 document.getElementById('year').textContent=new Date().getFullYear();
-render();
+supabaseClient.auth.onAuthStateChange(function(event,session){if(event==='SIGNED_OUT')currentAdmin=null;});
+async function init(){
+ await loadProducts();
+ const sessionResult=await supabaseClient.auth.getSession();
+ if(sessionResult.data&&sessionResult.data.session){
+  try{await verifyAdmin(sessionResult.data.session.user);}
+  catch(error){await supabaseClient.auth.signOut();currentAdmin=null;}
+ }
+}
+init();
 </script>
-</body></html>
+</body>
+</html>
